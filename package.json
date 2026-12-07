@@ -43,7 +43,7 @@
     "@astrojs/markdown-satteri": "0.4.4",
     "@types/matter-js": "^0.20.2",
     "katex": "0.16.47",
-    "subset-font": "^2.9.0",
+    "subset-font": "^2.10.0",
     "typescript": "^6.0.3"
   }
 }
